@@ -1,0 +1,4 @@
+train: '/home/k1/jj/flower-demo-yolo/bouquet-data/train/images'
+val:   '/home/k1/jj/flower-demo-yolo/bouquet-data/val/images'
+nc: 1
+names: ['bouquet']
